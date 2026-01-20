@@ -2,7 +2,7 @@
 
 <div align="center">
 
-![BrandPulse Logo](https://via.placeholder.com/200x60/EC4899/FFFFFF?text=BrandPulse)
+![BrandPulse Login](screenshots/login-page.png)
 
 **Real-Time Brand Intelligence That Detects Crises 98% Faster**
 
@@ -61,8 +61,6 @@ BrandPulse is a **real-time social media monitoring platform** that tracks brand
 ### Real-Time Brand Monitoring
 Track every mention across social platforms with live updates.
 
-![Brand Monitor](https://via.placeholder.com/800x400/F3F4F6/000000?text=Real-Time+Brand+Monitor)
-
 **Platforms Supported**:
 - Twitter/X
 - Reddit
@@ -76,8 +74,6 @@ Track every mention across social platforms with live updates.
 ### AI-Powered Sentiment Analysis
 Understand the emotion behind every mention with contextual analysis.
 
-![Sentiment Dashboard](https://via.placeholder.com/800x400/F3F4F6/000000?text=Sentiment+Analysis+Dashboard)
-
 **Capabilities**:
 - Positive/Negative/Neutral classification
 - Sarcasm and irony detection
@@ -89,8 +85,6 @@ Understand the emotion behind every mention with contextual analysis.
 
 ### Crisis Detection & Alerts
 Get instant alerts when sentiment turns negative at scale.
-
-![Crisis Alerts](https://via.placeholder.com/800x400/F3F4F6/000000?text=Crisis+Detection+Alerts)
 
 **Alert Types**:
 - Sentiment spike detection
@@ -104,8 +98,6 @@ Get instant alerts when sentiment turns negative at scale.
 ### Influencer Mapping
 Identify key voices talking about your brand.
 
-![Influencer Map](https://via.placeholder.com/800x400/F3F4F6/000000?text=Influencer+Network+Map)
-
 **Insights**:
 - Reach and engagement metrics
 - Sentiment toward your brand
@@ -117,8 +109,6 @@ Identify key voices talking about your brand.
 ### Competitive Intelligence
 Benchmark your brand against competitors in real-time.
 
-![Competitive Analysis](https://via.placeholder.com/800x400/F3F4F6/000000?text=Competitive+Benchmarking)
-
 **Metrics**:
 - Share of voice
 - Sentiment comparison
@@ -129,8 +119,6 @@ Benchmark your brand against competitors in real-time.
 
 ### Trending Topics & Word Clouds
 Visualize what people are saying about your brand.
-
-![Word Cloud](https://via.placeholder.com/800x400/F3F4F6/000000?text=Trending+Topics+Word+Cloud)
 
 **Analysis**:
 - Topic modeling with LDA
